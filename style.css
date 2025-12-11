@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-image: url(free-photo-of-serene-beach-dunes-at-porto-pino-sardinia.jpeg);
+    background-size: cover;
+}
+header{
+    background-color: lightblue;
+    text-align: center;
+    padding: 25px;
+}
+
+.navbar{
+    background-color: lightpink;
+    height: 30px;
+}
+
+aside{
+    width: 20%;
+    float: left;
+    padding: 10px;
+}
+
+section{
+    width: 40%;
+    float: left;
+    padding: 10px;
+}
+
+article{
+    border: 2px solid;
+    width: 40%;
+    float: left;
+    padding: 10px;
+}
+
+footer{
+    display: block;
+    clear: both;
+    background-color: lightblue;
+    text-align: center;
+    padding: 25px;
+}
+
+@media screen and (max-width:600px){
+    aside, section, article{
+        width:100%
+    }
+}
